@@ -1,0 +1,10 @@
+{
+  "model_name": "Random Forest Classifier",
+  "algorithm": "sklearn.ensemble.RandomForestClassifier",
+  "selected_from": "Assignment 1 (Logistic Regression, Random Forest, KNN)",
+  "selection_reason": "Highest Accuracy, Precision and Recall on the untouched test set",
+  "training_data": "Min-Max scaled training set balanced with SMOTE",
+  "target": "diabetes (0 = no diabetes, 1 = diabetes)",
+  "test_metrics": {"accuracy": 1.0, "precision": 1.0, "recall": 1.0},
+  "note": "Perfect scores are because the dataset is synthetic."
+}

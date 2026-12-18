@@ -202,6 +202,4 @@ python -m pytest -v
 | 503       | Model not loaded             |
 | 500       | Unexpected prediction error  |
 
-## Disclaimer
 
-Educational project using synthetic data. Not for real medical decisions.
